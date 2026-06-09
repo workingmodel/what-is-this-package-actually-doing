@@ -1,0 +1,55 @@
+{
+  "name": "@workingmodel/what-is-this-package-actually-doing",
+  "version": "1.0.0",
+  "description": "Runs an npm package and tells you what it actually does — network calls, file writes, child processes, env snooping.",
+  "license": "MIT",
+  "author": "Working Model",
+  "bin": {
+    "what-is-this-package-actually-doing": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "vitest": "^4.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "npm",
+    "package",
+    "audit",
+    "security",
+    "runtime",
+    "trace",
+    "network",
+    "spy",
+    "what-does-this-do",
+    "supply-chain",
+    "cli",
+    "debug"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/workingmodel/what-is-this-package-actually-doing.git"
+  },
+  "homepage": "https://github.com/workingmodel/what-is-this-package-actually-doing#readme"
+}
