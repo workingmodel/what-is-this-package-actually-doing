@@ -11,7 +11,7 @@ Installing some-package in sandbox…
 
 what-is-this-package-actually-doing
 Package: some-package@2.1.0
-Says it does: A helpful utility library
+Says what it does: A helpful utility library
 
 Running with tracer…
 
