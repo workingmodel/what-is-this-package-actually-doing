@@ -12,7 +12,7 @@ export function renderHeader(pkg: PackageInfo): void {
   console.log();
   console.log(chalk.bold("what-is-this-package-actually-doing"));
   console.log(chalk.dim(`Package: ${pkg.name}@${pkg.version}`));
-  if (pkg.description) console.log(chalk.dim(`Says it does: ${pkg.description}`));
+  if (pkg.description) console.log(chalk.dim(`Says what it does: ${pkg.description}`));
   console.log();
 }
 
